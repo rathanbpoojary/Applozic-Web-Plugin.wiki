@@ -27,7 +27,7 @@ Step 2: For the standard user interface, add the following Applozic messaging pl
 Step 3: Copy and paste below script before `</body>` to initialize plugin:
 
 
-    <script type="text/javascript" >window.applozic.init({userId: 'user id', appId: 'application id', desktopNotification: true});</script>
+    <script type="text/javascript" >window.applozic.init({userId: 'user id', appId: 'application id', contactDisplayName: contactName, contactDisplayImage: contactImageSrc, desktopNotification: true});</script>
 
 
 
@@ -37,6 +37,8 @@ Step 4: Replace the following parameters in script:
 
     userId: 'User Unique id',                 // required
     appId: 'Your application Id'             // required
+    contactDisplayName: 'Callback function to retrieve contact name by userId, function should receive one parameter as userId'        // optional
+    contactdisplayImage: 'Callback function for retrieve image src of contact by userId, function should receive one parameter as userId'     // optional
     
 
 
