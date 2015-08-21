@@ -38,7 +38,7 @@ Step 4: Replace the following parameters in script:
     userId: 'User Unique id',                 // required
     appId: 'Your application Id'             // required
     contactDisplayName: 'Callback function to retrieve contact name by userId, function should receive one parameter as userId'        // optional
-    contactdisplayImage: 'Callback function for retrieve image src of contact by userId, function should receive one parameter as userId'     // optional
+    contactDisplayImage: 'Callback function for retrieve image src of contact by userId, function should receive one parameter as userId'     // optional
     
 
 
