@@ -6,7 +6,6 @@ Integrate messaging plugin into your web application.
 
 A small jQuery plugin for integrating messaging into your web page to directly send and receive messages to other users via Applozic messaging platform and also to see your latest conversations.
 
-Note: Under progress, please visit http://www.applozic.com/ to get notified for latest updates.
 
 
 
