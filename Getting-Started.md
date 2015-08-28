@@ -74,7 +74,7 @@ Step 4: To add auto suggest users list in to field (optional)
      
         mck-msg-to
     
-Step 5: Functions to load contacts and load tab
+Step 5: Functions to load contacts and load tab (option)
    
    You can call below functions to load contacts or load tab
      
