@@ -79,4 +79,4 @@ Step 5: Functions to load contacts and load tab (optional)
    You can call below functions to load contacts or load tab
      
         1.  $applozic.fn.applozic('loadContacts', contacts);     // contacts is the json of contacts as shown in message.html
-        2.  $applozic.fn.applozic('loadTab', userId);             // userId of user whose tab to open for conversation 
+        2.  $applozic.fn.applozic('loadTab', userId);           // userId of user whose tab to open for conversation 
