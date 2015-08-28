@@ -68,10 +68,15 @@ Step 3: To customize layout of plugin :
         https://github.com/AppLozic/Applozic-Web-Plugin/blob/master/message/advanced/css/app/mck-sidebox-1.0.css 
 
 
-
 Step 4: To add auto suggest users list in to field (optional)
    
    You can bind auto suggest plugin on id
      
         mck-msg-to
     
+Step 5: Functions to load contacts and load tab
+   
+   You can call below functions to load contacts or load tab
+     
+        1.    $applozic.fn.applozic('loadContacts', contacts);     // contacts is the json of contacts as shown in message.html
+        2.   $applozic.fn.applozic('loadTab', userId);             // userId of user whose tab to open for conversation 
