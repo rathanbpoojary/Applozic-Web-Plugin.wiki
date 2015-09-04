@@ -15,7 +15,7 @@ Add Applozic messaging plugin into your web application :
 
     
 
-Step 1: Register at http://www.applozic.com/ to get the application Id.
+Step 1: Register at http://www.applozic.com/ to get the application key.
 
 
 Step 2: For the standard user interface, add the following Applozic messaging plugin script file before `</head>` into your web page:
@@ -26,7 +26,7 @@ Step 2: For the standard user interface, add the following Applozic messaging pl
 Step 3: Copy and paste below script before `</body>` to initialize plugin:
 
 
-    <script type="text/javascript" >window.applozic.init({userId: 'user id', appId: 'application id', contactDisplayName: contactName, contactDisplayImage: contactImageSrc, desktopNotification: true});</script>
+    <script type="text/javascript" >window.applozic.init({userId: 'user id', appId: 'application key', contactDisplayName: contactName, contactDisplayImage: contactImageSrc, desktopNotification: true});</script>
 
 
 
@@ -35,7 +35,7 @@ Step 4: Replace the following parameters in script:
 
 
     userId: 'User Unique id',                 // required
-    appId: 'Your application Id'             // required
+    appId: 'Your application key'             // required
     contactDisplayName: 'Callback function to retrieve contact name by userId, function should receive one parameter as userId'        // optional
     contactDisplayImage: 'Callback function for retrieve image src of contact by userId, function should receive one parameter as userId'     // optional
     
@@ -50,7 +50,7 @@ Open message.html file and change the following parameters:
 
                 
                 var mckClientId = "customer"; //put user id here
-                var mckClientAppId = "applozic-sample-app"; //application id generated in Step 1
+                var mckClientAppId = "applozic-sample-app"; //application key generated in Step 1
  
 
 
