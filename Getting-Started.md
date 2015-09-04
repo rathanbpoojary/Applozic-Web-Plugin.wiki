@@ -63,7 +63,7 @@ For sample, see [Web plugin](https://github.com/AppLozic/Applozic-Web-Plugin/tre
 Step 3: To customize layout of plugin : 
 
 
-    >You can modify mck-sidebox-1.0.css class located at :
+    You can modify mck-sidebox-1.0.css class located at :
         
         https://github.com/AppLozic/Applozic-Web-Plugin/blob/master/message/advanced/css/app/mck-sidebox-1.0.css 
 
@@ -72,7 +72,7 @@ Step 4: To add auto suggest users list in to field (optional)
    
    You can bind auto suggest plugin on id
      
-        mck-msg-to
+        mck-search
     
 Step 5: Functions to load contacts and load tab (optional)
    
