@@ -85,7 +85,7 @@ Step 7: Functions to load contacts and load tab (optional)
 
 For more customization -
     
-   In order to get online status of users add parameter given below in script shown in step2 -
+   In order to get online status of users add parameter given below in script shown in step3 -
  
         olStatus: true        // optional
 
