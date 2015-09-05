@@ -80,3 +80,12 @@ Step 7: Functions to load contacts and load tab (optional)
      
         1.  $applozic.fn.applozic('loadContacts', contacts);     // contacts is the json of contacts as shown in message.html
         2.  $applozic.fn.applozic('loadTab', userId);            // userId of user whose tab to open for conversation 
+
+
+
+For more customization -
+    
+   In order to get online status of users add parameter given below in script shown in step2 -
+ 
+        olStatus: true        // optional
+
